@@ -1,0 +1,80 @@
+# ========================================
+# AchieveHub Application Configuration - EXAMPLE
+# ========================================
+# Copy this file to application.properties and update with your values
+
+# ========================================
+# Application Information
+# ========================================
+spring.application.name=achievehub
+server.port=8080
+
+# ========================================
+# Database Configuration - PostgreSQL
+# ========================================
+spring.datasource.url=jdbc:postgresql://localhost:5432/achievehub
+spring.datasource.username=YOUR_DATABASE_USERNAME
+spring.datasource.password=YOUR_DATABASE_PASSWORD
+spring.datasource.driver-class-name=org.postgresql.Driver
+
+# ========================================
+# JPA / Hibernate Configuration
+# ========================================
+spring.jpa.database-platform=org.hibernate.dialect.PostgreSQLDialect
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
+spring.jpa.properties.hibernate.format_sql=true
+logging.level.org.hibernate.type.descriptor.sql.BasicBinder=TRACE
+
+# ========================================
+# JWT Configuration
+# ========================================
+# Generate a secure JWT secret: openssl rand -base64 32
+app.jwt.secret=CHANGE_THIS_TO_A_SECURE_RANDOM_STRING_AT_LEAST_32_CHARS
+app.jwt.expiration=86400000
+
+# ========================================
+# File Upload Configuration
+# ========================================
+spring.servlet.multipart.max-file-size=10MB
+spring.servlet.multipart.max-request-size=10MB
+spring.servlet.multipart.enabled=true
+
+# ========================================
+# File Storage Configuration
+# ========================================
+app.storage.type=local
+app.storage.local.upload-dir=uploads
+
+# AWS S3 Configuration (optional)
+# app.storage.s3.bucket-name=your-bucket-name
+# app.storage.s3.region=us-east-1
+# cloud.aws.credentials.access-key=YOUR_AWS_ACCESS_KEY
+# cloud.aws.credentials.secret-key=YOUR_AWS_SECRET_KEY
+
+# ========================================
+# Logging Configuration
+# ========================================
+logging.level.root=INFO
+logging.level.com.achievehub=DEBUG
+logging.level.org.springframework.web=DEBUG
+logging.level.org.springframework.security=DEBUG
+
+# ========================================
+# Security Configuration
+# ========================================
+spring.security.user.name=YOUR_ADMIN_USERNAME
+spring.security.user.password=YOUR_ADMIN_PASSWORD
+
+# ========================================
+# Error Handling
+# ========================================
+server.error.include-message=always
+server.error.include-binding-errors=always
+server.error.include-stacktrace=on_param
+server.error.include-exception=false
+
+# ========================================
+# CORS Configuration
+# ========================================
+app.cors.allowed-origins=http://localhost:3000,http://localhost:5173,http://localhost:5174

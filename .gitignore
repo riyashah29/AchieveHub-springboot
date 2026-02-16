@@ -1,0 +1,155 @@
+# AchieveHub - .gitignore
+# Specifies intentionally untracked files to ignore
+
+# ========================================
+# Compiled class files
+# ========================================
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# ========================================
+# IDE specific files
+# ========================================
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Eclipse
+.classpath
+.project
+.settings/
+bin/
+
+# NetBeans
+nbproject/private/
+build/
+nbbuild/
+dist/
+nbdist/
+
+# ========================================
+# Operating System files
+# ========================================
+
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+
+# ========================================
+# Application specific
+# ========================================
+
+# Local file uploads (don't commit uploaded files)
+uploads/
+!uploads/.gitkeep
+
+# Logs
+logs/
+*.log
+
+# Environment variables (contains secrets!)
+.env
+.env.local
+.env.production
+
+# ========================================
+# Build and dependency directories
+# ========================================
+node_modules/
+.mvn/
+mvnw
+mvnw.cmd
+
+# ========================================
+# Temporary files
+# ========================================
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# ========================================
+# Security sensitive files
+# ========================================
+# IMPORTANT: Do not commit files with real credentials!
+src/main/resources/application.properties
+application-prod.properties
+application-local.properties
+*.key
+*.pem
+*.p12
+*.jks
+
+# Keep the example file to help others setup
+!src/main/resources/application.properties.example
+
+# ========================================
+# Database
+# ========================================
+*.db
+*.sqlite
+*.sqlite3
+
+# ========================================
+# Other
+# ========================================
+.gradle/
+gradle/
+
+# ========================================
+# Frontend specific
+# ========================================
+# Dependencies
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+
+# Production build
+frontend/.vite/
+
+# Test files
+*.test.js
+*.test.jsx
+*.spec.js
+*.spec.jsx
+
+# Coverage reports
+coverage/
+.nyc_output/
+
+# ========================================
+# Backup and temporary files
+# ========================================
+*.backup
+*.bak
+*.old
+*_backup
+*_old
+
+# ========================================
+# Package manager locks (optional - some teams commit these)
+# ========================================
+# Uncomment if you don't want to track lock files
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
